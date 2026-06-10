@@ -1,0 +1,16 @@
+# Node
+node_modules/
+*.log
+.env
+.env.*
+!.env.example
+
+# Foundry
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+contracts/lib/
+
+# TS
+*.tsbuildinfo
+dist/

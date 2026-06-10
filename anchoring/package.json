@@ -1,0 +1,18 @@
+{
+  "name": "erc8004-agent-reputation-anchoring",
+  "version": "1.0.0",
+  "description": "Reference off-chain pipeline for anchoring graded agent outcomes as ERC-8004 reputation feedback.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "verify": "tsx verify.ts"
+  },
+  "dependencies": {
+    "viem": "^2.21.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.20",
+    "tsx": "^4.19.0",
+    "typescript": "^5.9.0"
+  }
+}
